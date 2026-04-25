@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ELEMENTS × BRUNO LUCCHETTI — Proposta de Parceria</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;600;700;900&display=swap');
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { background: #000; color: #fff; font-family: 'Montserrat', sans-serif; }
+  .page { max-width: 900px; margin: 0 auto; padding: 0 40px 80px; }
+
+  .header { display: flex; align-items: center; justify-content: space-between; padding: 40px 0 60px; border-bottom: 1px solid #c8a84b33; }
+  .logo-text { font-family: 'Bebas Neue', sans-serif; font-size: 28px; letter-spacing: 4px; color: #c8a84b; }
+  .x-sign { font-family: 'Bebas Neue', sans-serif; font-size: 36px; color: #333; letter-spacing: 8px; }
+  .partner-text { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 3px; color: #fff; }
+
+  .hero { padding: 80px 0 60px; }
+  .hero-tag { display: inline-block; background: #c8a84b; color: #000; font-size: 10px; font-weight: 700; letter-spacing: 3px; padding: 6px 14px; margin-bottom: 24px; text-transform: uppercase; }
+  .hero-title { font-family: 'Bebas Neue', sans-serif; font-size: 88px; line-height: 0.9; letter-spacing: 2px; margin-bottom: 8px; }
+  .hero-title .gold { color: #c8a84b; }
+  .hero-title .outline { -webkit-text-stroke: 2px #c8a84b; color: transparent; }
+  .hero-subtitle { font-size: 13px; color: #888; letter-spacing: 1px; margin-top: 24px; max-width: 500px; line-height: 2; }
+  .gold-line { width: 80px; height: 2px; background: linear-gradient(90deg, #c8a84b, transparent); margin: 40px 0; }
+
+  .section-label { font-size: 10px; letter-spacing: 4px; color: #c8a84b; text-transform: uppercase; margin-bottom: 16px; }
+  .section-title { font-family: 'Bebas Neue', sans-serif; font-size: 42px; letter-spacing: 2px; margin-bottom: 32px; }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin: 40px 0; }
+  .card { background: #0a0a0a; border: 1px solid #1a1a1a; padding: 32px; position: relative; overflow: hidden; }
+  .card::before { content: ''; position: absolute; top: 0; left: 0; width: 3px; height: 100%; background: #c8a84b; }
+  .card-number { font-family: 'Bebas Neue', sans-serif; font-size: 64px; color: #1a1a1a; position: absolute; top: 10px; right: 20px; line-height: 1; }
+  .card-icon { font-size: 28px; margin-bottom: 16px; }
+  .card-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; letter-spacing: 2px; color: #c8a84b; margin-bottom: 10px; }
+  .card-desc { font-size: 12px; color: #666; line-height: 1.8; }
+
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin: 40px 0; }
+  .split-box { padding: 40px; }
+  .split-box.left { background: #0d0d0d; border: 1px solid #c8a84b33; }
+  .split-box.right { background: #c8a84b; color: #000; }
+  .split-title { font-family: 'Bebas Neue', sans-serif; font-size: 32px; letter-spacing: 3px; margin-bottom: 24px; }
+  .split-box.right .split-title { color: #000; }
+  .split-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  .split-list li { font-size: 12px; line-height: 1.6; display: flex; align-items: flex-start; gap: 10px; color: #aaa; }
+  .split-box.right .split-list li { color: #000; }
+  .split-list li::before { content: '▸'; color: #c8a84b; flex-shrink: 0; }
+  .split-box.right .split-list li::before { color: #000; }
+
+  .numbers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; margin: 40px 0; }
+  .number-box { background: #0a0a0a; border: 1px solid #1a1a1a; padding: 32px 24px; text-align: center; }
+  .number-value { font-family: 'Bebas Neue', sans-serif; font-size: 52px; color: #c8a84b; line-height: 1; margin-bottom: 8px; }
+  .number-label { font-size: 10px; color: #555; letter-spacing: 2px; text-transform: uppercase; }
+
+  .modelo { background: #0a0a0a; border: 1px solid #c8a84b33; padding: 48px; margin: 40px 0; }
+  .modelo-title { font-family: 'Bebas Neue', sans-serif; font-size: 32px; letter-spacing: 2px; color: #c8a84b; margin-bottom: 24px; }
+  .modelo-row { display: flex; justify-content: space-between; align-items: center; padding: 16px 0; border-bottom: 1px solid #1a1a1a; }
+  .modelo-row:last-child { border-bottom: none; }
+  .modelo-key { font-size: 11px; color: #555; letter-spacing: 2px; text-transform: uppercase; }
+  .modelo-val { font-family: 'Bebas Neue', sans-serif; font-size: 18px; color: #fff; }
+  .modelo-val.gold { color: #c8a84b; }
+
+  .cta { text-align: center; padding: 80px 0 40px; }
+  .cta-pre { font-size: 10px; letter-spacing: 4px; color: #c8a84b; text-transform: uppercase; margin-bottom: 16px; }
+  .cta-title { font-family: 'Bebas Neue', sans-serif; font-size: 64px; line-height: 1; margin-bottom: 32px; }
+  .cta-btn { display: inline-block; background: #c8a84b; color: #000; font-family: 'Bebas Neue', sans-serif; font-size: 18px; letter-spacing: 4px; padding: 18px 48px; border: none; cursor: pointer; }
+
+  .footer-line { border-top: 1px solid #1a1a1a; margin-top: 60px; padding-top: 24px; display: flex; justify-content: space-between; align-items: center; }
+  .footer-text { font-size: 10px; color: #333; letter-spacing: 2px; }
+  .footer-gold { font-family: 'Bebas Neue', sans-serif; font-size: 14px; color: #c8a84b; letter-spacing: 3px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="header">
+    <span class="logo-text">ELEMENTS</span>
+    <span class="x-sign">×</span>
+    <span class="partner-text">BRUNO LUCCHETTI</span>
+  </div>
+
+  <div class="hero">
+    <div class="hero-tag">Proposta de Parceria Exclusiva</div>
+    <div class="hero-title">
+      <div class="gold">DIGITAL</div>
+      <div class="outline">EMPIRE</div>
+    </div>
+    <p class="hero-subtitle">Sua audiência. Nosso conteúdo. Resultados reais.<br>Uma parceria para transformar seu conhecimento em renda digital escalável.</p>
+    <div class="gold-line"></div>
+  </div>
+
+  <div class="section-label">// A oportunidade</div>
+  <div class="section-title">O QUE ESTÁ NA MESA</div>
+  <div class="cards">
+    <div class="card">
+      <span class="card-number">01</span>
+      <div class="card-icon">📘</div>
+      <div class="card-title">Ebooks Premium</div>
+      <div class="card-desc">Conteúdo exclusivo do Dr. Rafael em formato digital — produzido com IA em tempo recorde, sem custo inicial.</div>
+    </div>
+    <div class="card">
+      <span class="card-number">02</span>
+      <div class="card-icon">🎓</div>
+      <div class="card-title">Cursos Online</div>
+      <div class="card-desc">Transformar o conhecimento único de joias dentais e grillz em curso completo para dentistas e entusiastas.</div>
+    </div>
+    <div class="card">
+      <span class="card-number">03</span>
+      <div class="card-icon">🚀</div>
+      <div class="card-title">Lançamento Estratégico</div>
+      <div class="card-desc">Estratégia completa para sua base de 85k seguidores — copy, página de vendas, funil e programa de afiliados.</div>
+    </div>
+    <div class="card">
+      <span class="card-number">04</span>
+      <div class="card-icon">♾️</div>
+      <div class="card-title">Renda Recorrente</div>
+      <div class="card-desc">Produto digital vende enquanto você dorme. Sem estoque, sem logística, sem limite geográfico.</div>
+    </div>
+  </div>
+
+  <div class="section-label">// A divisão</div>
+  <div class="section-title">CADA UM ENTRA COM</div>
+  <div class="split">
+    <div class="split-box left">
+      <div class="split-title">VOCÊ TRAZ</div>
+      <ul class="split-list">
+        <li>62,5k seguidores engajados no @elementsjoiadental</li>
+        <li>Autoridade e credibilidade no nicho dental/estético</li>
+        <li>Conhecimento único sobre joias dentais e grillz</li>
+        <li>Rede de dentistas credenciados em todo o Brasil</li>
+        <li>Sua imagem como Dr. Rafael Ferrari CRO 90.999</li>
+      </ul>
+    </div>
+    <div class="split-box right">
+      <div class="split-title">EU TRAGO</div>
+      <ul class="split-list">
+        <li>Produção completa do conteúdo digital com IA</li>
+        <li>Página de vendas profissional e funil de conversão</li>
+        <li>Estratégia de lançamento e marketing digital</li>
+        <li>Gestão da Hotmart, afiliados e métricas</li>
+        <li>Análise de dados e otimização contínua</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="section-label">// O potencial</div>
+  <div class="section-title">OS NÚMEROS</div>
+  <div class="numbers">
+    <div class="number-box">
+      <div class="number-value">85K</div>
+      <div class="number-label">Seguidores nas 3 contas</div>
+    </div>
+    <div class="number-box">
+      <div class="number-value">R$97</div>
+      <div class="number-label">Ticket médio sugerido</div>
+    </div>
+    <div class="number-box">
+      <div class="number-value">R$82K</div>
+      <div class="number-label">Potencial com 1% conversão</div>
+    </div>
+  </div>
+
+  <div class="modelo">
+    <div class="modelo-title">MODELO DE NEGÓCIO</div>
+    <div class="modelo-row">
+      <span class="modelo-key">Formato</span>
+      <span class="modelo-val">Coprodução via Hotmart</span>
+    </div>
+    <div class="modelo-row">
+      <span class="modelo-key">Divisão de receita</span>
+      <span class="modelo-val gold">50% / 50%</span>
+    </div>
+    <div class="modelo-row">
+      <span class="modelo-key">Primeiro produto</span>
+      <span class="modelo-val">Ebook — Joias Dentais: do Básico ao Premium</span>
+    </div>
+    <div class="modelo-row">
+      <span class="modelo-key">Prazo para lançar</span>
+      <span class="modelo-val gold">7 dias</span>
+    </div>
+    <div class="modelo-row">
+      <span class="modelo-key">Investimento inicial</span>
+      <span class="modelo-val gold">ZERO</span>
+    </div>
+  </div>
+
+  <div class="cta">
+    <div class="cta-pre">// Próximo passo</div>
+    <div class="cta-title">VAMOS<br>CONSTRUIR<br><span style="color:#c8a84b">JUNTOS?</span></div>
+    <button class="cta-btn">ACEITAR A PARCERIA</button>
+  </div>
+
+  <div class="footer-line">
+    <span class="footer-text">PROPOSTA CONFIDENCIAL • 2026</span>
+    <span class="footer-gold">ELEMENTS × BRUNO LUCCHETTI</span>
+  </div>
+</div>
+</body>
+</html>
